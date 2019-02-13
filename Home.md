@@ -1,12 +1,9 @@
-## Installation
-1. Add a new appliance template to GNS 3 as a Docker container.
-1. Select New image, image name: ticpu/gns3-dockrouter:latest.
-1. Name it dockrouter.
-1. Add more adapters as needed.
-1. Leave default Start command.
-1. Use telnet console type.
-1. No need to define any environment variable.
-1. Click Finish.
+## Quick start
+1. Download dockrouter.gns3a from the repository.
+1. In GNS3, go in File, Import appliance and select the file you just downloaded.
+1. Go through the Wizard using the default values.
+1. Add the device on the network diagram, GNS3 will pull the Docker image.
+1. You can now edit the network configuration using right click, edit config; on the device.
 
 ## Usage
 The dockrouter item can be added to your network diagram like any other device.  It will start with no service running and no interface setup.  The easiest way to setup interfaces is to use GNS3 network configuration menu (right click, edit config) which will bring up a Debian ifupdown network configuration file.
