@@ -11,7 +11,7 @@
 ## Usage
 The dockrouter item can be added to your network diagram like any other device.  It will start with no service running and no interface setup.  The easiest way to setup interfaces is to use GNS3 network configuration menu (right click, edit config) which will bring up a Debian ifupdown network configuration file.
 
-Simply connecting eth0 to a NAT cloud and uncommenting `auto eth0` and `iface eth0 inet dhcp` will setup a DHCP on eth0 on boot.
+Simply connecting eth0 to a NAT cloud and uncommenting `auto eth0` and `iface eth0 inet dhcp` will setup a DHCP on eth0 on boot.  You have to use full paths in pre-up/up/down/post-down stanzas, otherwise, busybox internal commands will be used first.
 
 To start a service, right click on the dock router, select Show in file manager, navigate to etc/network/disabled, edit a configuration file then paste it in the parent folder.  The service will start and show logs on the main console.
 
