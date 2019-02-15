@@ -5,6 +5,11 @@
 1. Add the device on the network diagram, GNS3 will pull the Docker image.
 1. You can now edit the network configuration using right click, edit config; on the device.
 
+## Concept
+Dockrouter aims to be as lightweight in the exportable project so to be usable as standard documentation.  To keep complexity at a minimum, no other volume than the default /etc/network are mounted.  If a configuration is located in the disabled subfolder, the service will be stopped, if it is moved back in the parent folder, the service will start.  If a configuration file is edited, the service is either reloaded or restarted.
+
+This appliance is not aimed at being secure, thus, no login is used anywhere and certificate authorities are built upon well known keys to be compatible between Docker rebuild.  Keys are not stored in the configuration directory as they add 500KB of data to the resulting ZIP/gns3project file.
+
 ## Usage
 The dockrouter item can be added to your network diagram like any other device.  It will start with no service running and no interface setup.  The easiest way to setup interfaces is to use GNS3 network configuration menu (right click, edit config) which will bring up a Debian ifupdown network configuration file.
 
